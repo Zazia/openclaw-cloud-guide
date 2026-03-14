@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw 云平台购买极简指南 | 小白用户尝鲜必看</title>
+    <meta name="description" content="四大云平台 OpenClaw 部署方案对比，价格、操作步骤、安全权限一目了然，专为零基础用户打造的实操指南。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand"><span class="icon">🦞</span> OpenClaw 指南</div>
+            <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#overview">平台对比</a></li>
+                <li><a href="#fees">费用说明</a></li>
+                <li><a href="#guide">操作指南</a></li>
+                <li><a href="#safety">安全实操</a></li>
+                <li><a href="#tips">避坑指南</a></li>
+                <li><a href="#detail">详细参考</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="badge">📅 适配 2026 年 3 月最新版</div>
+            <h1>小白用户尝鲜 OpenClaw<br>云平台购买极简指南</h1>
+            <p class="subtitle">OpenClaw（「小龙虾」）是 AI 从「对话」迈向「执行」的标志性开源智能体 ——
+                它能直接接管终端完成文件读写、浏览器控制、命令执行等系统级自动化任务。本指南帮你用最低成本、最少配置快速上手。</p>
+        </div>
+    </section>
+
+    <!-- Section 1: Platform Overview Cards -->
+    <section id="overview">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">⚡ 核心对比</div>
+                <h2>四大平台一览</h2>
+                <p>价格、操作、定位一目了然，选适合你的平台</p>
+            </div>
+            <div class="platform-grid">
+
+                <!-- 火山引擎 -->
+                <div class="platform-card volcano">
+                    <div class="card-header">
+                        <span class="card-title">🌋 火山引擎 ArkClaw</span>
+                        <span class="card-tag">最快上手</span>
+                    </div>
+                    <div class="price-block">
+                        <span class="price-main">9.9</span><span class="price-unit">元/首月</span>
+                        <div class="price-note">Lite 版 · 免费体验 7 天 · 含 100 万豆包 Token</div>
+                    </div>
+                    <ul class="card-features">
+                        <li><span class="feat-icon">✅</span> SaaS 托管，0 配置秒级启动，无需服务器</li>
+                        <li><span class="feat-icon">✅</span> 预集成飞书生态，支持多模型切换</li>
+                        <li><span class="feat-icon">✅</span> 仅需 2 步完成部署</li>
+                        <li><span class="feat-icon">⚠️</span> 无法修改底层权限或添加私有插件</li>
+                    </ul>
+                    <div class="card-audience"><strong>适合：</strong>纯小白、飞书用户、短期尝鲜（1-7 天）</div>
+                    <div class="stars"><span class="star">★</span><span class="star">★</span><span
+                            class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                </div>
+
+                <!-- 腾讯云 -->
+                <div class="platform-card tencent" style="position:relative;overflow:visible;">
+                    <span class="recommended-badge">推荐</span>
+                    <div class="card-header">
+                        <span class="card-title">☁️ 腾讯云轻量服务器</span>
+                        <span class="card-tag">性价比之王</span>
+                    </div>
+                    <div class="price-block">
+                        <span class="price-main">38</span><span class="price-unit">元/首年</span>
+                        <div class="price-note">2核2G · 赠 5000 万 Token（90 天有效）</div>
+                    </div>
+                    <ul class="card-features">
+                        <li><span class="feat-icon">✅</span> 预制镜像一键部署，保留原生权限灵活性</li>
+                        <li><span class="feat-icon">✅</span> 支持自定义插件和模型配置</li>
+                        <li><span class="feat-icon">✅</span> 仅需 3 步完成部署</li>
+                        <li><span class="feat-icon">⚠️</span> 需手动配置安全组（开放 18789 端口）</li>
+                    </ul>
+                    <div class="card-audience"><strong>适合：</strong>想深入体验原生能力的用户、中期使用（1-3 月）</div>
+                    <div class="stars"><span class="star">★</span><span class="star">★</span><span
+                            class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                </div>
+
+                <!-- 阿里云 -->
+                <div class="platform-card alibaba">
+                    <div class="card-header">
+                        <span class="card-title">🛡️ 阿里云 JVS Claw</span>
+                        <span class="card-tag">企业级安全</span>
+                    </div>
+                    <div class="price-block">
+                        <span class="price-main">68</span><span class="price-unit">元/首年</span>
+                        <div class="price-note">2核2G · 每个模型赠 100 万 Token（3 个月有效）</div>
+                    </div>
+                    <ul class="card-features">
+                        <li><span class="feat-icon">✅</span> ClawSpace 强隔离安全环境</li>
+                        <li><span class="feat-icon">✅</span> 支持多实例并发运行</li>
+                        <li><span class="feat-icon">✅</span> 双方案可选（自建 + 托管）</li>
+                        <li><span class="feat-icon">⚠️</span> 操作步骤较多（4-5 步），出站网络受限</li>
+                    </ul>
+                    <div class="card-audience"><strong>适合：</strong>企业用户、对数据安全有要求的用户</div>
+                    <div class="stars"><span class="star">★</span><span class="star">★</span><span
+                            class="star">★</span><span class="star">★</span><span class="star empty">★</span></div>
+                </div>
+
+                <!-- Kimi -->
+                <div class="platform-card kimi">
+                    <div class="card-header">
+                        <span class="card-title">🧠 Kimi KimiClaw</span>
+                        <span class="card-tag">长文本专精</span>
+                    </div>
+                    <div class="price-block">
+                        <span class="price-main">199</span><span class="price-unit">元/月</span>
+                        <div class="price-note">Allegretto 版 · 含 1000 万 K2.5 Token · 无新客优惠</div>
+                    </div>
+                    <ul class="card-features">
+                        <li><span class="feat-icon">✅</span> 深度绑定 K2.5 长文本模型（200K 上下文）</li>
+                        <li><span class="feat-icon">✅</span> 内置 40GB 云存储，支持联网搜索</li>
+                        <li><span class="feat-icon">✅</span> 仅需 2 步完成部署</li>
+                        <li><span class="feat-icon">⚠️</span> 仅支持 Kimi 模型，默认关闭沙箱有安全风险</li>
+                    </ul>
+                    <div class="card-audience"><strong>适合：</strong>Kimi 重度用户、处理论文/代码等长文本</div>
+                    <div class="stars"><span class="star">★</span><span class="star">★</span><span
+                            class="star">★</span><span class="star empty">★</span><span class="star empty">★</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Fee Explanation -->
+    <section id="fees">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">💰 费用说明</div>
+                <h2>两笔钱分开算，别搞混</h2>
+                <p>云端部署 OpenClaw 的费用和使用 AI 模型的费用是独立计算的</p>
+            </div>
+
+            <div class="callout warning">
+                <div class="callout-title">⚠️ 核心提醒：两笔费用完全独立</div>
+                <p><strong>第一笔 —— 「工位费」（计算资源）：</strong>买的是云服务器 / 实例的运行时间，就像在办公楼里租一个工位，OpenClaw 在上面运行。不管你用不用 AI
+                    模型，只要服务器开着就要付这笔钱。</p>
+                <p style="margin-top:10px"><strong>第二笔 —— 「脑力费」（大模型 API）：</strong>买的是 AI 模型思考的消耗，按 Token（文字量）计费。每次让
+                    OpenClaw 执行任务时，它需要调用大模型来理解你的指令，这部分按用量另外算钱。</p>
+                <ul>
+                    <li>部分平台两费合一：火山引擎 ArkClaw 的 Coding Plan 包含了一定量的模型调用额度</li>
+                    <li>部分平台两费分开：腾讯云、阿里云需要单独购买服务器 + 单独充值模型 API</li>
+                    <li>Token 赠送额度用完后，需要自行充值，否则 OpenClaw 无法调用 AI 模型</li>
+                </ul>
+            </div>
+
+            <div class="fee-grid">
+                <div class="fee-item">
+                    <div class="fee-icon">🖥️</div>
+                    <div class="fee-name">计算实例</div>
+                    <div class="fee-desc">按 CPU/内存配置和时长计费，核心成本项</div>
+                </div>
+                <div class="fee-item">
+                    <div class="fee-icon">💾</div>
+                    <div class="fee-name">存储空间</div>
+                    <div class="fee-desc">系统盘/数据盘费用，最低需 10GB SSD</div>
+                </div>
+                <div class="fee-item">
+                    <div class="fee-icon">🌐</div>
+                    <div class="fee-name">网络带宽</div>
+                    <div class="fee-desc">按流出流量计费，通常有免费额度</div>
+                </div>
+                <div class="fee-item">
+                    <div class="fee-icon">🧠</div>
+                    <div class="fee-name">模型 API</div>
+                    <div class="fee-desc">按 Token 计费，输入/输出分别计价</div>
+                </div>
+            </div>
+
+            <!-- Token价格对比 -->
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>📊 各平台大模型 API 价格对比</h3>
+                    <span class="accordion-arrow">▼</span>
+                </div>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>平台</th>
+                                        <th>模型</th>
+                                        <th>输入价格</th>
+                                        <th>输出价格</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>火山引擎</td>
+                                        <td>豆包系列</td>
+                                        <td>0.003 元/千Token</td>
+                                        <td>0.018 元/千Token</td>
+                                    </tr>
+                                    <tr>
+                                        <td>火山引擎</td>
+                                        <td>Kimi K2.5</td>
+                                        <td>0.004 元/千Token</td>
+                                        <td>0.021 元/千Token</td>
+                                    </tr>
+                                    <tr>
+                                        <td>腾讯云</td>
+                                        <td>混元模型</td>
+                                        <td>0.002 元/千Token</td>
+                                        <td>0.015 元/千Token</td>
+                                    </tr>
+                                    <tr>
+                                        <td>腾讯云</td>
+                                        <td>Kimi K2.5</td>
+                                        <td>0.004 元/千Token</td>
+                                        <td>0.021 元/千Token</td>
+                                    </tr>
+                                    <tr>
+                                        <td>阿里云</td>
+                                        <td>通义千问</td>
+                                        <td>3 元/百万Token</td>
+                                        <td>18 元/百万Token</td>
+                                    </tr>
+                                    <tr>
+                                        <td>阿里云</td>
+                                        <td>Kimi K2.5</td>
+                                        <td>4 元/百万Token</td>
+                                        <td>21 元/百万Token</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Kimi</td>
+                                        <td>Kimi K2.5</td>
+                                        <td>0.004 元/千Token</td>
+                                        <td>0.021 元/千Token</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p style="margin-top:12px;font-size:0.82rem;color:var(--text-muted)">💡 参考：输入 1000 字 ≈ 1500
+                            Token，输出 1000 字 ≈ 2000 Token</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Step-by-step Guide -->
+    <section id="guide">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">📋 操作指南</div>
+                <h2>各平台极简操作步骤</h2>
+                <p>选择你的目标平台，按步骤操作即可</p>
+            </div>
+
+            <div class="guide-tabs">
+                <button class="guide-tab active" onclick="switchTab(this, 'tab-volcano')">🌋 火山引擎</button>
+                <button class="guide-tab" onclick="switchTab(this, 'tab-tencent')">☁️ 腾讯云</button>
+                <button class="guide-tab" onclick="switchTab(this, 'tab-alibaba')">🛡️ 阿里云</button>
+                <button class="guide-tab" onclick="switchTab(this, 'tab-kimi')">🧠 Kimi</button>
+            </div>
+
+            <!-- 火山引擎 -->
+            <div class="guide-content active" id="tab-volcano">
+                <div class="guide-panel">
+                    <div class="guide-meta">
+                        <div class="guide-meta-item"><span class="meta-label">购买服务：</span><span
+                                class="meta-value">ArkClaw Coding Plan</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">Token 赠送：</span><span class="meta-value">✅
+                                含 100 万豆包 Token</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">费用模式：</span><span class="meta-value">工位+脑力
+                                合一</span></div>
+                    </div>
+                    <div class="callout info" style="margin-bottom:20px">
+                        <div class="callout-title">💡 说明</div>
+                        <p>火山引擎的 Coding Plan 同时包含了「工位费」和一定量的「脑力费」—— 即你购买的套餐里已含模型调用额度，超出部分按量计费。个人用户无需实名认证。</p>
+                    </div>
+                    <div class="steps">
+                        <div class="step" data-step="1">
+                            <div class="step-title">注册并开通 Coding Plan</div>
+                            <div class="step-desc">访问 <a href="https://www.volcengine.com/product/ark" target="_blank"
+                                    style="color:var(--text-accent)">火山方舟官网</a>，注册账号。进入「Coding Plan」页面，选择 Lite 版（首月 9.9
+                                元或免费 7 天体验）。</div>
+                        </div>
+                        <div class="step" data-step="2">
+                            <div class="step-title">创建 ArkClaw 实例并开始使用</div>
+                            <div class="step-desc">在「ArkClaw 专区」点击「创建实例」，系统约 10 秒自动完成部署。部署后直接在网页端对话，或绑定飞书账号同步任务。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 腾讯云 -->
+            <div class="guide-content" id="tab-tencent">
+                <div class="guide-panel">
+                    <div class="guide-meta">
+                        <div class="guide-meta-item"><span class="meta-label">购买服务：</span><span
+                                class="meta-value">轻量应用服务器</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">Token 赠送：</span><span class="meta-value">✅
+                                赠 5000 万 Token（90 天）</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">费用模式：</span><span class="meta-value">工位+脑力
+                                分开</span></div>
+                    </div>
+                    <div class="callout info" style="margin-bottom:20px">
+                        <div class="callout-title">💡 说明</div>
+                        <p>腾讯云的服务器费和模型费是分开的 —— 38 元买的是「工位」（服务器），5000 万 Token 是实名认证后额外赠送的「脑力」，Token 用完后需自行充值。需完成身份证 +
+                            人脸/银行卡实名认证。</p>
+                    </div>
+                    <div class="steps">
+                        <div class="step" data-step="1">
+                            <div class="step-title">注册并完成实名认证</div>
+                            <div class="step-desc">访问 <a href="https://cloud.tencent.com/product/lighthouse"
+                                    target="_blank" style="color:var(--text-accent)">腾讯云轻量应用服务器官网</a>，注册并完成实名认证（身份证 +
+                                人脸/银行卡二选一）。</div>
+                        </div>
+                        <div class="step" data-step="2">
+                            <div class="step-title">选购 OpenClaw 预制镜像</div>
+                            <div class="step-desc">在「应用市场」搜索「OpenClaw 中文社区版」，选择广州地域、2 核 2G 配置，支付 38 元首年费用。系统约 3 分钟自动部署。
+                            </div>
+                        </div>
+                        <div class="step" data-step="3">
+                            <div class="step-title">配置安全组并粘贴 API Key</div>
+                            <div class="step-desc">在实例详情页「防火墙」中放通 <code>18789</code> 端口，然后在「应用管理」中粘贴大模型 API Key
+                                即可使用。<strong>注意：</strong>不要把 18789 端口直接暴露公网，建议设置 IP 白名单。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 阿里云 -->
+            <div class="guide-content" id="tab-alibaba">
+                <div class="guide-panel">
+                    <div class="guide-meta">
+                        <div class="guide-meta-item"><span class="meta-label">购买服务：</span><span
+                                class="meta-value">轻量应用服务器 / JVS Claw</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">Token 赠送：</span><span class="meta-value">✅
+                                每个模型赠 100 万 Token</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">费用模式：</span><span class="meta-value">工位+脑力
+                                分开</span></div>
+                    </div>
+                    <div class="callout info" style="margin-bottom:20px">
+                        <div class="callout-title">💡 说明</div>
+                        <p>阿里云的服务器费和模型费分开计算。68 元买的是「工位」（服务器），模型的 Token 额度需在百炼平台单独领取。需身份证刷脸或支付宝授权实名认证。</p>
+                    </div>
+                    <div class="steps">
+                        <div class="step" data-step="1">
+                            <div class="step-title">注册并完成实名认证</div>
+                            <div class="step-desc">访问 <a href="https://www.aliyun.com/product/simple-application-server"
+                                    target="_blank" style="color:var(--text-accent)">阿里云轻量应用服务器官网</a>，注册并完成实名认证。</div>
+                        </div>
+                        <div class="step" data-step="2">
+                            <div class="step-title">选购 OpenClaw 专属镜像</div>
+                            <div class="step-desc">在「镜像市场」搜索「OpenClaw 2026 稳定版」，选择广州地域、2 核 2G 配置，支付 68 元首年费用。系统约 5
+                                分钟自动部署。</div>
+                        </div>
+                        <div class="step" data-step="3">
+                            <div class="step-title">配置安全组</div>
+                            <div class="step-desc">在「安全组」中放通 <code>18789</code> 端口。<strong>重要：</strong>同样建议通过 IP
+                                白名单限制访问，不要直接暴露公网。</div>
+                        </div>
+                        <div class="step" data-step="4">
+                            <div class="step-title">配置百炼 API Key</div>
+                            <div class="step-desc">在「应用管理」中配置百炼 API Key，即可开始使用。如需托管方案，可选择 JVS Claw 独立隔离环境。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kimi -->
+            <div class="guide-content" id="tab-kimi">
+                <div class="guide-panel">
+                    <div class="guide-meta">
+                        <div class="guide-meta-item"><span class="meta-label">购买服务：</span><span
+                                class="meta-value">KimiClaw Coding Plan</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">Token 赠送：</span><span class="meta-value">✅
+                                含 1000 万 K2.5 Token</span></div>
+                        <div class="guide-meta-item"><span class="meta-label">费用模式：</span><span class="meta-value">工位+脑力
+                                合一</span></div>
+                    </div>
+                    <div class="callout warning" style="margin-bottom:20px">
+                        <div class="callout-title">⚠️ 注意</div>
+                        <p>KimiClaw 价格较高（199 元/月），且默认关闭沙箱隔离存在安全风险。仅推荐 Kimi 模型重度用户选择。需手机号注册 + 实名认证，不得用于商业用途。</p>
+                    </div>
+                    <div class="steps">
+                        <div class="step" data-step="1">
+                            <div class="step-title">注册并订阅 Coding Plan</div>
+                            <div class="step-desc">访问 <a href="https://kimi.com/" target="_blank"
+                                    style="color:var(--text-accent)">Kimi 官网</a>，注册并完成实名认证。点击「KimiClaw」入口，选择 Allegretto
+                                版（199 元/月）。</div>
+                        </div>
+                        <div class="step" data-step="2">
+                            <div class="step-title">创建实例并开始使用</div>
+                            <div class="step-desc">等待系统初始化实例（约 60 秒），自动绑定 Kimi K2.5 模型。完成后直接在 Kimi
+                                界面对话，或配置飞书/企业微信接收任务结果。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Safety & Compliance -->
+    <section id="safety">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">🔒 安全实操</div>
+                <h2>安全与合规操作指南</h2>
+                <p>根据你想让 OpenClaw 做的事，了解需要什么权限和注意事项</p>
+            </div>
+
+            <div class="scenario-grid">
+                <div class="scenario-card">
+                    <div class="scenario-q"><span class="q-icon">📁</span> 想用它整理文件、批量重命名？</div>
+                    <div class="scenario-a">
+                        需要<span class="highlight">「文件系统访问」权限</span>。火山引擎/阿里云需在后台显式授权目录；腾讯云需在 Docker 配置中开放写权限。<br>
+                        <span class="safe">✅ 建议：</span>首次部署后，立即限制文件访问目录为专属工作区（如
+                        <code>~/openclaw-workspace</code>），避免误操作重要文件。
+                    </div>
+                </div>
+                <div class="scenario-card">
+                    <div class="scenario-q"><span class="q-icon">⌨️</span> 想用它执行脚本、拉取代码？</div>
+                    <div class="scenario-a">
+                        需要<span class="highlight">「Shell 命令执行」权限</span>。火山引擎/阿里云需用户二次确认（审批模式）；腾讯云需将命令添加到白名单。<br>
+                        <span class="danger">❌ 禁止：</span>不要使用 <code>full</code> 权限集，这会赋予管理员级别权限，可能被恶意指令利用执行高危操作（如格式化磁盘）。
+                    </div>
+                </div>
+                <div class="scenario-card">
+                    <div class="scenario-q"><span class="q-icon">🌐</span> 想用它浏览网页、下载资源？</div>
+                    <div class="scenario-a">
+                        需要<span class="highlight">「网络访问」权限</span>。所有平台均为有限开放。火山引擎/阿里云需配置可信域名白名单。<br>
+                        <span class="safe">✅ 建议：</span>仅开放必要的域名访问，防止访问恶意网站或泄露隐私数据到外部服务器。
+                    </div>
+                </div>
+                <div class="scenario-card">
+                    <div class="scenario-q"><span class="q-icon">🖥️</span> 想用它控制浏览器做自动化操作？</div>
+                    <div class="scenario-a">
+                        需要<span class="highlight">「GUI 操作」权限</span>。好消息：所有平台均支持 Chrome/Edge 浏览器控制，无需额外配置。<br>
+                        <span class="safe">✅ 建议：</span>搭配 <code>coding</code> 权限集即可，这是兼顾体验和安全的最优选择。
+                    </div>
+                </div>
+            </div>
+
+            <!-- 权限等级卡片 -->
+            <h3 style="margin-top:40px;margin-bottom:8px;font-size:1.05rem;">🎚️ 权限等级选择指南</h3>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:20px;">OpenClaw 官方将权限分为四个等级，尝鲜用户应选择
+                minimal 或 coding</p>
+            <div class="perm-grid">
+                <div class="perm-card recommended">
+                    <div class="perm-level">minimal</div>
+                    <div class="perm-name">监控级</div>
+                    <div class="perm-desc">仅查看系统状态，无执行权限。适合纯体验基础对话功能。</div>
+                    <span class="perm-badge safe">✅ 推荐新手</span>
+                </div>
+                <div class="perm-card recommended">
+                    <div class="perm-level">coding</div>
+                    <div class="perm-name">开发级</div>
+                    <div class="perm-desc">开放文件读写、命令执行。适合辅助编程用户。</div>
+                    <span class="perm-badge safe">✅ 推荐尝鲜</span>
+                </div>
+                <div class="perm-card">
+                    <div class="perm-level">messaging</div>
+                    <div class="perm-name">办公级</div>
+                    <div class="perm-desc">开放聊天场景权限。适合飞书/企业微信消息同步。</div>
+                    <span class="perm-badge warn">⚠️ 视需选用</span>
+                </div>
+                <div class="perm-card">
+                    <div class="perm-level">full</div>
+                    <div class="perm-name">管理员级</div>
+                    <div class="perm-desc">所有系统级权限。风险极高，仅限专业开发者。</div>
+                    <span class="perm-badge danger">🚫 禁止新手</span>
+                </div>
+            </div>
+
+            <div class="callout danger" style="margin-top:24px;">
+                <div class="callout-title">🚫 端口安全红线</div>
+                <p>OpenClaw 默认通信端口 <code>18789</code> 禁止直接暴露公网！直接暴露会被黑客扫描利用。<strong>正确做法：</strong>通过云平台的反向代理或安全组设置 IP
+                    白名单，只允许你自己的 IP 访问。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Pitfall Guide & Recommendations -->
+    <section id="tips">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">🎯 推荐 & 避坑</div>
+                <h2>按使用时长选方案 + 避坑指南</h2>
+            </div>
+
+            <div class="reco-timeline">
+                <div class="reco-item best">
+                    <div class="reco-duration">短期尝鲜 1-7 天</div>
+                    <div class="reco-platform">🌋 火山引擎</div>
+                    <div class="reco-reason">0 成本免费体验 7 天，0 配置秒级启动</div>
+                </div>
+                <div class="reco-item">
+                    <div class="reco-duration">中期体验 1-3 个月</div>
+                    <div class="reco-platform">☁️ 腾讯云</div>
+                    <div class="reco-reason">日均不到 0.2 元，5000 万 Token 够用上百次</div>
+                </div>
+                <div class="reco-item">
+                    <div class="reco-duration">长期使用 3 个月+</div>
+                    <div class="reco-platform">🌋 火山引擎 Pro</div>
+                    <div class="reco-reason">多模型并行调度，高并发任务支持</div>
+                </div>
+                <div class="reco-item">
+                    <div class="reco-duration">企业级场景</div>
+                    <div class="reco-platform">🛡️ 阿里云</div>
+                    <div class="reco-reason">强隔离环境，多实例并发，合规要求</div>
+                </div>
+            </div>
+
+            <div class="pitfall-grid" style="margin-top:32px;">
+                <div class="pitfall-card safety">
+                    <div class="pitfall-title">🔐 安全避坑</div>
+                    <ul>
+                        <li><strong>禁用 full 权限集</strong> —— 即使尝鲜也不行，一旦被恶意利用后果严重</li>
+                        <li><strong>限制文件访问目录</strong> —— 首次部署后立即设置，仅允许专属工作目录</li>
+                        <li><strong>18789 端口设白名单</strong> —— 绝不直接暴露公网</li>
+                    </ul>
+                </div>
+                <div class="pitfall-card cost">
+                    <div class="pitfall-title">💸 成本避坑</div>
+                    <ul>
+                        <li><strong>用新客优惠</strong> —— 腾讯云首年 38 元比原价便宜近 70%</li>
+                        <li><strong>避免按量计费</strong> —— 长期使用成本比包年包月高 3-5 倍</li>
+                        <li><strong>Token 量力而行</strong> —— 输入 1000 字 ≈ 1500 Token，超出免费额度后费用累积快</li>
+                    </ul>
+                </div>
+                <div class="pitfall-card stability">
+                    <div class="pitfall-title">🔧 稳定性避坑</div>
+                    <ul>
+                        <li><strong>提前做 ICP 备案</strong> —— 国内节点需 7-10 天备案，未备案无法访问公网</li>
+                        <li><strong>选 Linux 系统</strong> —— 云平台最稳定的运行环境</li>
+                        <li><strong>保证最低配置</strong> —— 至少 2 核 2GB 内存 + 10GB SSD</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Detailed Reference (Collapsible) -->
+    <section id="detail">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">📖 详细参考</div>
+                <h2>更多技术细节</h2>
+                <p>点击展开查看完整对比表格</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>📊 多维度综合评分表</h3>
+                    <span class="accordion-arrow">▼</span>
+                </div>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>维度</th>
+                                        <th>权重</th>
+                                        <th>火山引擎</th>
+                                        <th>腾讯云</th>
+                                        <th>阿里云</th>
+                                        <th>Kimi</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>权限开放度</td>
+                                        <td>30%</td>
+                                        <td>4.5</td>
+                                        <td>4.5</td>
+                                        <td>4.0</td>
+                                        <td>5.0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>价格竞争力</td>
+                                        <td>40%</td>
+                                        <td>4.5</td>
+                                        <td>5.0</td>
+                                        <td>4.0</td>
+                                        <td>2.0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>功能完备性</td>
+                                        <td>20%</td>
+                                        <td>4.5</td>
+                                        <td>5.0</td>
+                                        <td>4.5</td>
+                                        <td>4.0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>稳定性</td>
+                                        <td>10%</td>
+                                        <td>5.0</td>
+                                        <td>4.5</td>
+                                        <td>4.5</td>
+                                        <td>4.0</td>
+                                    </tr>
+                                    <tr style="font-weight:700;">
+                                        <td>综合得分</td>
+                                        <td>100%</td>
+                                        <td>4.65</td>
+                                        <td style="color:var(--accent-emerald)">4.75 👑</td>
+                                        <td>4.25</td>
+                                        <td>3.70</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p style="margin-top:12px;font-size:0.85rem;color:var(--text-secondary)">小白推荐排序：<strong>腾讯云 &gt;
+                                火山引擎 &gt; 阿里云 &gt; Kimi</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>🔒 各平台权限开放度详细对比</h3>
+                    <span class="accordion-arrow">▼</span>
+                </div>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>平台</th>
+                                        <th>沙箱隔离</th>
+                                        <th>文件系统</th>
+                                        <th>Shell 执行</th>
+                                        <th>网络访问</th>
+                                        <th>GUI 操作</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>火山引擎</td>
+                                        <td>高（容器隔离）</td>
+                                        <td>需显式授权</td>
+                                        <td>需审批</td>
+                                        <td>有限开放</td>
+                                        <td class="check">✅</td>
+                                    </tr>
+                                    <tr>
+                                        <td>腾讯云</td>
+                                        <td>中（Docker）</td>
+                                        <td>只读挂载</td>
+                                        <td>白名单机制</td>
+                                        <td>有限开放</td>
+                                        <td class="check">✅</td>
+                                    </tr>
+                                    <tr>
+                                        <td>阿里云</td>
+                                        <td>高（ClawSpace）</td>
+                                        <td>授权挂载</td>
+                                        <td>审批模式</td>
+                                        <td>有限开放</td>
+                                        <td class="check">✅</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Kimi</td>
+                                        <td>低（默认关闭）</td>
+                                        <td>完全开放</td>
+                                        <td>完全开放</td>
+                                        <td>完全开放</td>
+                                        <td class="check">✅</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>⚙️ 核心自动化功能对比</h3>
+                    <span class="accordion-arrow">▼</span>
+                </div>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>功能</th>
+                                        <th>火山引擎</th>
+                                        <th>腾讯云</th>
+                                        <th>阿里云</th>
+                                        <th>Kimi</th>
+                                        <th>备注</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>网页浏览</td>
+                                        <td class="check">✅</td>
+                                        <td class="check">✅</td>
+                                        <td class="check">✅</td>
+                                        <td class="check">✅</td>
+                                        <td>火山/阿里需配可信域名白名单</td>
+                                    </tr>
+                                    <tr>
+                                        <td>GUI 操作</td>
+                                        <td class="check">✅</td>
+                                        <td class="check">✅</td>
+                                        <td class="check">✅</td>
+                                        <td class="check">✅</td>
+                                        <td>均支持 Chrome/Edge 控制</td>
+                                    </tr>
+                                    <tr>
+                                        <td>文件读写</td>
+                                        <td class="check">✅ 需授权</td>
+                                        <td class="check">✅ 需手动开放</td>
+                                        <td class="check">✅ 需授权挂载</td>
+                                        <td class="check">✅</td>
+                                        <td>腾讯云需在 Docker 配置开放写权限</td>
+                                    </tr>
+                                    <tr>
+                                        <td>代码执行</td>
+                                        <td class="check">✅ 需审批</td>
+                                        <td class="check">✅ 白名单</td>
+                                        <td class="check">✅ 需审批</td>
+                                        <td class="check">✅</td>
+                                        <td>火山/阿里需二次确认</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p style="margin-top:12px;font-size:0.82rem;color:var(--text-muted)">
+                            所有平台均未阉割核心功能，只是通过权限限制来降低安全风险。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>📝 注册与合规要求</h3>
+                    <span class="accordion-arrow">▼</span>
+                </div>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>平台</th>
+                                        <th>实名认证</th>
+                                        <th>ICP 备案</th>
+                                        <th>合规要求</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>火山引擎</td>
+                                        <td>个人用户无需实名</td>
+                                        <td>SaaS 免备案</td>
+                                        <td>同意服务协议，数据存国内节点</td>
+                                    </tr>
+                                    <tr>
+                                        <td>腾讯云</td>
+                                        <td>身份证+人脸/银行卡</td>
+                                        <td>国内需备案（7-10天）</td>
+                                        <td>完成实名才能购买</td>
+                                    </tr>
+                                    <tr>
+                                        <td>阿里云</td>
+                                        <td>身份证刷脸/支付宝</td>
+                                        <td>国内需备案</td>
+                                        <td>完成实名才能部署</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Kimi</td>
+                                        <td>手机号+实名（必填）</td>
+                                        <td>无明确要求</td>
+                                        <td>不得用于商业用途或违法活动</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>🎓 新手引导资源</h3>
+                    <span class="accordion-arrow">▼</span>
+                </div>
+                <div class="accordion-body">
+                    <div class="accordion-content">
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>平台</th>
+                                        <th>官方文档</th>
+                                        <th>视频教程</th>
+                                        <th>社区支持</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>火山引擎</td>
+                                        <td>ArkClaw 用户指南 + API 文档</td>
+                                        <td>B 站 10 分钟快速上手</td>
+                                        <td>飞书社群 · 7×24 客服</td>
+                                    </tr>
+                                    <tr>
+                                        <td>腾讯云</td>
+                                        <td>部署指南 + 常见问题</td>
+                                        <td>开发者社区 15 分钟教程</td>
+                                        <td>QQ 社群 · 工作日 9-18 点</td>
+                                    </tr>
+                                    <tr>
+                                        <td>阿里云</td>
+                                        <td>计算巢部署指南 + API 文档</td>
+                                        <td>B 站 20 分钟企业级教程</td>
+                                        <td>钉钉社群 · 7×24 客服</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Kimi</td>
+                                        <td>KimiClaw 用户指南 + FAQ</td>
+                                        <td>B 站 5 分钟快速上手</td>
+                                        <td>官方社群 · 工作日 9-18 点</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>📅 适配 2026 年 3 月最新版 OpenClaw &amp; 国内主流云厂商政策</p>
+            <p style="margin-top:6px;">本指南仅为尝鲜参考，请以各平台官方最新公告为准</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // Mobile nav toggle
+        document.getElementById('navToggle').addEventListener('click', function () {
+            document.getElementById('navLinks').classList.toggle('open');
+        });
+
+        // Close mobile nav on link click
+        document.querySelectorAll('.nav-links a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                document.getElementById('navLinks').classList.remove('open');
+            });
+        });
+
+        // Tab switching
+        function switchTab(btn, tabId) {
+            document.querySelectorAll('.guide-tab').forEach(function (t) { t.classList.remove('active'); });
+            document.querySelectorAll('.guide-content').forEach(function (c) { c.classList.remove('active'); });
+            btn.classList.add('active');
+            document.getElementById(tabId).classList.add('active');
+        }
+
+        // Accordion toggle
+        function toggleAccordion(header) {
+            var accordion = header.parentElement;
+            accordion.classList.toggle('open');
+        }
+
+        // Scroll to top button
+        var scrollBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 400) {
+                scrollBtn.classList.add('visible');
+            } else {
+                scrollBtn.classList.remove('visible');
+            }
+        });
+        scrollBtn.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
